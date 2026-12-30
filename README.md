@@ -23,7 +23,7 @@
 ---
 
 ## Live Deployment
-- **Production URL:** _Updated upon Vercel deployment verification_
+- **Production URL:** **https://cineverse-chi-five.vercel.app**
 - **OpenAPI 3.1 Spec:** `/api/openapi`
 - **Repository:** https://github.com/Codewizard1312/CineVerse
 
