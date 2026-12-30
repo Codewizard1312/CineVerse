@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-30T16:11:25.481764+00:00",
+  "datasetNote": "Synthetic persona-driven benchmark (120 simulated users, leave-40%-out split, seed=42) over the actual CineVerse catalogue metadata. Not production user telemetry.",
+  "numUsers": 120,
+  "numItems": 32,
+  "numInteractions": 959,
+  "models": [
+    {
+      "name": "Random Baseline",
+      "precisionAt5": 0.12,
+      "recallAt5": 0.1625,
+      "ndcgAt5": 0.1382,
+      "precisionAt10": 0.1158,
+      "recallAt10": 0.3167,
+      "ndcgAt10": 0.2109,
+      "coverage": 1.0
+    },
+    {
+      "name": "Popularity Prior",
+      "precisionAt5": 0.1283,
+      "recallAt5": 0.1833,
+      "ndcgAt5": 0.1536,
+      "precisionAt10": 0.13,
+      "recallAt10": 0.3611,
+      "ndcgAt10": 0.2408,
+      "coverage": 0.4375
+    },
+    {
+      "name": "TF-IDF + Cosine",
+      "precisionAt5": 0.2117,
+      "recallAt5": 0.2924,
+      "ndcgAt5": 0.2627,
+      "precisionAt10": 0.1892,
+      "recallAt10": 0.5292,
+      "ndcgAt10": 0.3751,
+      "coverage": 1.0
+    },
+    {
+      "name": "Hybrid TF-IDF + MMR (Prod)",
+      "precisionAt5": 0.1983,
+      "recallAt5": 0.275,
+      "ndcgAt5": 0.2634,
+      "precisionAt10": 0.19,
+      "recallAt10": 0.5347,
+      "ndcgAt10": 0.3865,
+      "coverage": 1.0
+    }
+  ]
+}
