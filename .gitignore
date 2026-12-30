@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# CineVerse extra ignores
+.env
+.env.*
+!.env.example
+*.log
+playwright-report/
+test-results/
+.vercel/
+__pycache__/
+*.pyc
+.cineverse-data/
